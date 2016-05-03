@@ -1,6 +1,6 @@
-# Servidor Sincronico
+# Servidor Asincronico
 
-## Creación Servidor  Sincronico
+## Creación Servidor  Asincronico
 
 	//Imporatacion de Librerias
 	var http = require("http"),
@@ -23,3 +23,5 @@
 		//Mientras que no se cierre se puede seguir mandando muchas prespuestas
 		res.end();
 	}).listen(1337);
+
+
