@@ -22,3 +22,17 @@
 		//Mientras que no se cierre se puede seguir mandando muchas prespuestas
 		res.end();
 	}).listen(1337);
+
+## Pagina Html
+
+	<!DOCTYPE html>
+
+	<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta charset="utf-8" />
+		<title></title>
+	</head>
+	<body>
+		<h1>Hola Mundo</h1>
+	</body>
+	</html>
