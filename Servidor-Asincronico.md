@@ -24,4 +24,16 @@
 		res.end();
 	}).listen(1337);
 
+## Pagina HTML
 
+	<!DOCTYPE html>
+
+	<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta charset="utf-8" />
+		<title></title>
+	</head>
+	<body>
+		<h1>Hola Mundo</h1>
+	</body>
+	</html>
