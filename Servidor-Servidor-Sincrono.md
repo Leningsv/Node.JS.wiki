@@ -1,5 +1,7 @@
 # Creacion Servidor Sincrono
 
+Este tipo de servidor esta basado en una ejecución secuencial.
+
 	//Imporatacion de Librerias
 	var http = require("http"),
 		//Libreria para leer archivos
